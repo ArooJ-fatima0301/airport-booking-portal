@@ -1,70 +1,175 @@
-# Getting Started with Create React App
+# ✈️ Airport Booking Portal
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fully functional frontend Airport Booking System built with React.js and Tailwind CSS.
 
-## Available Scripts
+## 🔗 Live Demo
+> Coming soon
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📌 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- 🔐 Role-based Authentication (Passenger, Employee, Admin)
+- 🧳 Passenger: Search flights, book tickets, seat selection, cancel bookings
+- 👷 Employee: View and update booking statuses
+- 🛡️ Admin: Manage flights (add/edit/delete), manage users, dashboard overview
+- 🌙 Dark / Light mode toggle
+- 🔔 Toast notifications
+- 💾 Local Storage for data persistence
+- 📱 Fully responsive design
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend framework |
+| React Router DOM | Page navigation |
+| Tailwind CSS v3 | Styling |
+| React Icons | Icons |
+| React Hot Toast | Notifications |
+| Local Storage | Data persistence |
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 👤 Demo Accounts
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Role | Email | Password |
+|---|---|---|
+| Passenger | passenger@demo.com | 123456 |
+| Employee | employee@demo.com | 123456 |
+| Admin | admin@demo.com | 123456 |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🚀 Setup Instructions
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Prerequisites
+- Node.js (v16 or higher)
+- npm
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. **Clone the repository**
+```bash
+   git clone https://github.com/ArooJ-fatima0301/airport-booking-portal.git
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+2. **Go into the project folder**
+```bash
+   cd airport-booking-portal
+```
 
-## Learn More
+3. **Install dependencies**
+```bash
+   npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. **Start the development server**
+```bash
+   npm start
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+5. **Open in browser**
+http://localhost:3000
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 📁 Folder Structure
 
-### Analyzing the Bundle Size
+src/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+├── assets/
 
-### Making a Progressive Web App
+├── components/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+│   ├── Layout.jsx
 
-### Advanced Configuration
+│   ├── Navbar.jsx
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+│   ├── Sidebar.jsx
 
-### Deployment
+│   ├── StatCard.jsx
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+│   ├── SeatSelector.jsx
 
-### `npm run build` fails to minify
+│   └── ProtectedRoute.jsx
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+├── context/
+
+│   └── AuthContext.jsx
+
+├── data/
+
+│   └── dummyData.js
+
+├── pages/
+
+│   ├── auth/
+
+│   │   ├── Login.jsx
+
+│   │   └── Register.jsx
+
+│   ├── passenger/
+
+│   │   ├── SearchFlights.jsx
+
+│   │   └── MyBookings.jsx
+
+│   ├── employee/
+
+│   │   └── ManageBookings.jsx
+
+│   ├── admin/
+
+│   │   ├── AdminDashboard.jsx
+
+│   │   ├── ManageFlights.jsx
+
+│   │   └── ManageUsers.jsx
+
+│   ├── Dashboard.jsx
+
+│   ├── Profile.jsx
+
+│   └── Contact.jsx
+
+├── routes/
+
+│   └── AppRoutes.jsx
+
+├── App.jsx
+
+└── index.css
+
+---
+
+## 📸 Screenshots
+
+> ### Login Page
+![Login](src/assets/screenshots/login.png)
+
+### Dashboard
+![Dashboard](src/assets/screenshots/dashboard.png)
+
+### Search Flights
+![Flights](src/assets/screenshots/flights.png)
+
+### Seat Selection
+![Seat Selector](src/assets/screenshots/seat-selector.png)
+
+### Admin Dashboard
+![Admin](src/assets/screenshots/admin.png)
+
+### Dark Mode
+![Dark Mode](src/assets/screenshots/dark-mode.png)
+
+---
+
+## 👨‍💻 Developer
+
+**Arooj Fatima**  
+Submitted for: Airport Booking Portal Task  
+Assigned by: Usama Aslam
